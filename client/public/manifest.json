@@ -1,0 +1,16 @@
+{
+  "name": "3168 House — Cosmetics Website, POS & Backend",
+  "short_name": "3168 House",
+  "description": "3168 House Professional Cosmetics Storefront, POS Cashier Terminal & Backend System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#1C1917",
+  "icons": [
+    {
+      "src": "/images/products/hero-store.jpg",
+      "sizes": "400x400",
+      "type": "image/jpeg"
+    }
+  ]
+}

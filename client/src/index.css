@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-ivory: #FAF7F2;
+    --brand-cream: #F3ECE2;
+    --brand-charcoal: #1C1917;
+    --brand-gold: #C89B6E;
+    --brand-gold-dark: #A67B4E;
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans Khmer', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-display {
+    font-family: 'Playfair Display', 'Noto Sans Khmer', Georgia, serif;
+  }
+
+  .font-khmer {
+    font-family: 'Noto Sans Khmer', 'Inter', sans-serif;
+  }
+
+  html, body {
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.safe-pb {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(28, 25, 23, 0.18);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(28, 25, 23, 0.32);
+}
+
+/* Thermal 80mm Receipt Print Styling */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible !important;
+  }
+  #printable-receipt {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 80mm !important;
+    max-width: 80mm !important;
+    margin: 0 !important;
+    padding: 4mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+    font-size: 11px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

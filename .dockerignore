@@ -1,0 +1,5 @@
+node_modules
+.git
+*.log
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm

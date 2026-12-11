@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: 3168-house-pos
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AUTH_SECRET
+        generateValue: true

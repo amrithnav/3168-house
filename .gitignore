@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+server/public/
